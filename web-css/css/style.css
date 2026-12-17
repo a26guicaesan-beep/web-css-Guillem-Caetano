@@ -1,0 +1,166 @@
+/* =========================================================
+   Rutes Verdes — Full d'estils
+   Alumne/a: ______________________
+
+   Reprodueix el disseny de la carpeta "referencia" només amb CSS.
+   La captura "cotes" indica les mides de cada caixa.
+   No modifiquis l'estructura de index.html.
+   ========================================================= */
+
+
+
+/* general */
+* {
+  margin: 0;  /* marge: espai per fora */
+  padding: 0;  /* espai per dins */
+  box-sizing: border-box;  /* la mida inclou padding i vora */
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;  /* color text */
+  background-color: #f2f2f2;  /* color fons */
+}
+
+/* capçalera */
+.capcalera {
+  display: flex;  /* posa els elements en fila */
+  justify-content: space-between;  /* repartiment horitzontal */
+  align-items: center;  /* alineació vertical */
+  height: 80px;
+  padding: 0 40px;
+  background-color: #ffffff;
+}
+
+.logo {
+  font-size: 24px; 
+  font-weight: bold;  /* negreta */
+  color: #2f6b47;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;  /* separació entre elements */
+}
+
+.menu a {
+  padding: 10px 20px;
+  border-radius: 5px;  /* cantonades rodones */
+  color: #333333;
+  text-decoration: none;  /* treu el subratllat */
+}
+
+.menu a:hover {  /* quan passa el ratolí */
+  background-color: #2f6b47;
+  color: #ffffff;
+}
+
+/* banner */
+.banner {
+  padding: 60px 20px;
+  background-color: #2f6b47;
+  color: #ffffff;
+  text-align: center;  /* centra text */
+}
+
+.banner h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  font-size: 20px;
+}
+
+/* contingut */
+.contingut {
+  max-width: 1000px;
+  margin: 0 auto;  /* centra la caixa perque si no queda goofy */
+  padding: 40px 20px;
+}
+
+.contingut h2 {
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* targetes */
+.targetes {
+  display: grid;  /* distribució en graella */
+  grid-template-columns: repeat(3, 1fr);  /* 3 columnes iguals */
+  gap: 30px;
+}
+
+.targeta {
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;  /* estil de la fucking vora */
+  border-radius: 10px;
+}
+
+.targeta img {
+  width: 100%;  /* ocupa tot l'ample */
+  height: auto;
+  border-radius: 10px;
+}
+
+.targeta h3 {
+  font-size: 22px;
+  color: #2f6b47;
+  margin: 12px 0 8px;
+}
+
+/* peu */
+.peu {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background-color: #333333;
+  color: #ffffff;
+}
+
+/* tablet */
+@media (max-width: 900px) {  /* 900px o menys */
+  .targetes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* mobil */
+@media (max-width: 600px) {
+
+  .capcalera {
+    flex-direction: column;  /* un element sota l'altre */
+    gap: 10px;
+    height: auto;
+    padding: 15px 10px;
+  }
+
+  .menu {
+    gap: 5px;
+  }
+
+  .menu a {
+    padding: 10px;
+  }
+
+  .banner {
+    padding: 40px 20px;
+  }
+
+  .banner h1 {
+    font-size: 30px;
+  }
+
+  .targetes {
+    grid-template-columns: 1fr;
+  }
+
+  .peu {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+  }
+}
